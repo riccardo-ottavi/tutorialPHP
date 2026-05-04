@@ -1,32 +1,9 @@
-<!DOCTYPE html>
-<html lang="en">
+<?php
+    include("database.php");
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <style>
-        form {
-            display: flex;
-            flex-direction: column;
-            width: 200px;
-            padding: 40px;
-        }
+    $sql = "INSERT INTO users (user, password) VALUES ('Patrick', 'stella1')";
 
-        label {
-            margin-bottom: 5px;
-        }
-    </style>
-</head>
+    mysqli_query($conn, $sql);
 
-<body>
-    <h1>Esempio</h1>
-    <?php
-        $numbers = array(1,2,3,4);
-        foreach($numbers as $number){
-            echo "$number <br>";
-        }
-    ?>
-</body>
-
-</html>
+    mysqli_close($conn)
+?>
